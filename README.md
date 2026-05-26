@@ -1,2 +1,5 @@
-# frida-arm32-Brawl-Stars-53
-Frida script for Brawl Stars v53 (ARM32). Connect redirect to custom server and memory patching.
+# frida-arm32-research
+
+ARM32 Frida script for runtime analysis.
+
+Includes connection redirection and memory patching techniques for testing environments.
